@@ -1,0 +1,10 @@
+{
+  "SEED": 42,
+  "MODE": "study",
+  "IMAGE_BATCH": 64,
+  "HEAD_BATCH": 128,
+  "HEAD_EPOCHS": 40,
+  "HEAD_LR": 0.001,
+  "HEAD_WEIGHT_DECAY": 0.0001,
+  "device": "cuda"
+}
