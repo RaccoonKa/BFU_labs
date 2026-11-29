@@ -1,0 +1,29 @@
+# Virtual environment
+.venv/
+venv/
+
+# IDE & Editor
+.vscode/
+.idea/
+.cursorrules
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Secrets & logs
+.env
+*.key
+*.pem
+*.log
+*.db
+*.sqlite
